@@ -1,0 +1,5 @@
+functions-framework==3.*
+Flask
+google-genai
+google-cloud-bigquery
+vertexai
